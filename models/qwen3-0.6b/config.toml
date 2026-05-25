@@ -1,0 +1,26 @@
+# qwen3-0.6b — runtime config (rkllm-runtime, not rknnlite)
+
+[model]
+id = "qwen3-0.6b"
+version = "1.0.0"
+task = "llm-agent"
+quant = "W8A8"
+rknn_runtime_version = "2.3.2"
+runtime = "rkllm"
+
+[architecture]
+hidden_size = 1024
+num_layers = 28
+num_heads = 16
+max_context_length = 4096
+vocab_size = 151936
+
+[tokenizer]
+type = "bpe"
+huggingface_id = "Qwen/Qwen3-0.6B"
+
+[generation]
+default_max_new_tokens = 512
+default_temperature = 0.7
+default_top_p = 0.9
+default_top_k = 40

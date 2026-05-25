@@ -1,0 +1,36 @@
+# mediapipe-face-det-full — preprocessing + runtime config
+
+[model]
+id = "mediapipe-face-det-full"
+version = "1.0.0"
+task = "face-detection"
+quant = "INT8"
+rknn_runtime_version = "2.3.2"
+
+[input]
+name = "input"
+shape = [1, 3, 192, 192]
+dtype = "uint8"
+channel_order = "RGB"
+
+[preprocess]
+target_height = 192
+target_width = 192
+resize_mode = "letterbox_keep_ratio"
+mean = [127.5, 127.5, 127.5]
+std = [127.5, 127.5, 127.5]
+
+[[output]]
+name = "regressors"
+shape = [1, 2304, 16]
+dtype = "float32"
+
+[[output]]
+name = "classificators"
+shape = [1, 2304, 1]
+dtype = "float32"
+
+[postprocess]
+score_threshold = 0.5
+nms_iou_threshold = 0.3
+num_anchors = 2304

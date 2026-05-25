@@ -1,0 +1,26 @@
+# phi3-mini — runtime config (rkllm-runtime, not rknnlite)
+
+[model]
+id = "phi3-mini"
+version = "1.0.0"
+task = "llm-agent"
+quant = "W8A8"
+rknn_runtime_version = "2.3.2"
+runtime = "rkllm"
+
+[architecture]
+hidden_size = 3072
+num_layers = 32
+num_heads = 32
+max_context_length = 4096
+vocab_size = 32064
+
+[tokenizer]
+type = "sentencepiece"
+huggingface_id = "microsoft/Phi-3-mini-4k-instruct"
+
+[generation]
+default_max_new_tokens = 512
+default_temperature = 0.7
+default_top_p = 0.9
+default_top_k = 40

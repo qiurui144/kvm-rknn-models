@@ -11,3 +11,10 @@ dist/
 *.tar.zst
 .env
 tmp/
+
+# RKNN model binaries — too large for git, distributed via GitHub Release assets
+*.rknn
+*.rkllm
+
+# Conversion source artifacts
+sources/

@@ -1,0 +1,31 @@
+# paddle-ocr-v4-det — preprocessing + runtime config
+
+[model]
+id = "paddle-ocr-v4-det"
+version = "1.0.0"
+task = "ocr-detection"
+quant = "INT8"
+rknn_runtime_version = "2.3.2"
+
+[input]
+name = "x"
+shape = [1, 3, 736, 1280]   # NCHW
+dtype = "uint8"
+channel_order = "RGB"
+
+[preprocess]
+target_height = 736
+target_width = 1280
+resize_mode = "longer_side_keep_ratio"
+mean = [123.675, 116.28, 103.53]
+std = [58.395, 57.12, 57.375]
+
+[output]
+name = "sigmoid_0.tmp_0"
+shape = [1, 1, 736, 1280]
+dtype = "float32"
+
+[postprocess]
+prob_threshold = 0.3
+box_threshold = 0.6
+unclip_ratio = 1.5

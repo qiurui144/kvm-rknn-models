@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "paddle-ocr-v4-det",
+      "version": "1.0.0",
+      "task": "ocr-detection",
+      "quant": "INT8",
+      "size_mb": 1.7,
+      "rknn_runtime_version": "2.3.2",
+      "release_url": null,
+      "subdir": "models/paddle-ocr-v4-det"
+    },
+    {
+      "id": "paddle-ocr-v4-rec",
+      "version": "1.0.0",
+      "task": "ocr-recognition",
+      "quant": "INT8",
+      "size_mb": 7.0,
+      "rknn_runtime_version": "2.3.2",
+      "release_url": null,
+      "subdir": "models/paddle-ocr-v4-rec"
+    },
+    {
+      "id": "mediapipe-face-det-short",
+      "version": "1.0.0",
+      "task": "face-detection",
+      "quant": "INT8",
+      "size_mb": 0.8,
+      "rknn_runtime_version": "2.3.2",
+      "release_url": null,
+      "subdir": "models/mediapipe-face-det-short"
+    },
+    {
+      "id": "mediapipe-face-det-full",
+      "version": "1.0.0",
+      "task": "face-detection",
+      "quant": "INT8",
+      "size_mb": 1.9,
+      "rknn_runtime_version": "2.3.2",
+      "release_url": null,
+      "subdir": "models/mediapipe-face-det-full"
+    },
+    {
+      "id": "qwen3-0.6b",
+      "version": "1.0.0",
+      "task": "llm-agent",
+      "quant": "W8A8",
+      "size_mb": 700.0,
+      "rknn_runtime_version": "2.3.2",
+      "release_url": null,
+      "subdir": "models/qwen3-0.6b"
+    },
+    {
+      "id": "phi3-mini",
+      "version": "1.0.0",
+      "task": "llm-agent",
+      "quant": "W8A8",
+      "size_mb": 3800.0,
+      "rknn_runtime_version": "2.3.2",
+      "release_url": null,
+      "subdir": "models/phi3-mini"
+    }
+  ]
+}
